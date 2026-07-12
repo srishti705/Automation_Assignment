@@ -7,10 +7,9 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "streamingappbucketb15"
+    bucket       = "srishti-test-bucket-07"
     key          = "travelmemory/terraform.tfstate"
-    region       = "us-west-2"
-    use_lockfile = true
+    region       = "us-east-1"
     encrypt      = true
   }
 }

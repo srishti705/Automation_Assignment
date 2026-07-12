@@ -1,3 +1,4 @@
+
 variable "aws_region" {
   description = "AWS region to deploy resources"
   type        = string
@@ -50,13 +51,13 @@ variable "public_key_path" {
 variable "web_instance_type" {
   description = "EC2 instance type for the web server"
   type        = string
-  default     = "t2.small"
+  default     = "t3.micro"
 }
 
 variable "db_instance_type" {
   description = "EC2 instance type for the database server"
   type        = string
-  default     = "t2.small"
+  default     = "t3.micro"
 }
 
 variable "hash_key" {

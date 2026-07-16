@@ -95,7 +95,7 @@ cp terraform.tfvars.example terraform.tfvars
 terraform init
 ```
 
-![Terraform Init Output](./screenshots/terraform-init-output.png)
+
 
 ### Step 3 – S3 Backend + DynamoDB Locking
 
@@ -178,16 +178,13 @@ ansible all -m ping
 # db  | SUCCESS => { "ping": "pong" }
 ```
 
-![ansible all -m ping success](./screenshots/ansible-ping.png)
+
 
 ### Step 4 – Run Playbook
 
 ```bash
 ansible-playbook site.yml
 ```
-
-![Ansible Running](./screenshots/playbook-running.png)
-![Ansible All Ok](./screenshots/playbook-all-ok.png)
 
 ---
 
@@ -203,9 +200,6 @@ ansible-playbook site.yml
 ```bash
 curl http://100.49.217.31:3001/trip
 ```
-
-![TravelMemory app in browser](./screenshots/tm-browser.png)
-![TravelMemory app in add browser](./screenshots/tm-add-browser.png)
 
 ---
 
@@ -232,8 +226,7 @@ cd terraform/
 terraform destroy
 ```
 
-![Terraform destroy](./screenshots/terraform-destroy-1.png)
-![Terraform destroy done](./screenshots/terraform-destroy-2.png)
+
 
 
 > Deletes all AWS resources. S3 bucket has `prevent_destroy = true` — delete manually if needed.
@@ -242,6 +235,3 @@ terraform destroy
 
 ## Author
 
-**Avinash Sain**  
-GitHub: https://github.com/Avinashsain  
-Repository: https://github.com/Avinashsain/TravelMemory26

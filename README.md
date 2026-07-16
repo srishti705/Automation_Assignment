@@ -35,7 +35,6 @@ Internet
     └── MongoDB 7.0
 ```
 
-![AWS VPC Architecture](./screenshots/aws-vpc-architecture.png)
 
 ---
 
@@ -105,8 +104,7 @@ terraform apply -target=aws_dynamodb_table.terraform_lock
 terraform init -migrate-state
 ```
 
-![S3 bucket with state file](./screenshots/s3-bucket-with-state-file.png)
-![DynamoDB lock table](./screenshots/dynamoDB-lock-table.png)
+
 
 
 ### Step 4 – Plan and Apply
@@ -116,9 +114,6 @@ terraform plan
 terraform apply
 ```
 
-![Terraform plan-1](./screenshots/terraform-plan-1.png)
-![Terraform plan-2](./screenshots/terraform-plan-2.png)
-![Terraform apply complete](./screenshots/terraform-init-output.png)
 
 ### Step 5 – Outputs
 
@@ -127,8 +122,6 @@ terraform output
 # web_server_public_ip = "100.49.217.31"
 # db_server_private_ip = "10.0.2.116"
 ```
-![Terraform Outputs](./screenshots/terraform-init-output.png)
-![EC2 instances in AWS Console](./screenshots/ec2-instances.png)
 
 ### Resources Created
 

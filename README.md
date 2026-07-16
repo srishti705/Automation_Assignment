@@ -225,6 +225,7 @@ curl http://100.49.217.31:3001/trip
 cd terraform/
 terraform destroy
 ```
+![Uploading Terraform1.png…]()
 
 
 

@@ -86,7 +86,7 @@ TravelMemory26/
 aws configure
 ```
 
-![AWS CLI Configuration](./screenshots/aws-cli-configuration.png)
+
 
 ### Step 2 – Initialize Terraform
 
